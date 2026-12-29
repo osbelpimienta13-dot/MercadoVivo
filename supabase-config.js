@@ -7,7 +7,7 @@
 // ============================================================
 
 const SUPABASE_URL = "https://rmwgceohewksmjxthcvf.supabase.co/rest/v1/";
-const SUPABASE_ANON_KEY = "sb_publishable_zZWj1gWvTCBUmxKr2odusg_aymMYInl";
+const SUPABASE_ANON_KEY = "sb_publishable_zIdyynfvA_iQ0k_4VRMF6g_csrBjzBv";
 
 // Cliente global reutilizado por todas las páginas.
 // Se crea de forma "defensiva": si la librería de Supabase no llegó a
