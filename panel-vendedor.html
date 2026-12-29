@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Vendedor - MercadoVivo</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header>
+        <h1>Panel de Vendedor</h1>
+        <button id="btn-logout">Cerrar Sesión</button>
+    </header>
+
+    <main>
+        <!-- Sección para gestionar la tienda (si es necesario) -->
+        <section id="seccion-tienda" style="display: none;">
+            <h2>Mi Tienda</h2>
+            <p id="nombre-tienda"></p>
+            <!-- Aquí podrías añadir un formulario para editar datos de la tienda -->
+        </section>
+
+        <!-- Sección para listar y crear casas -->
+        <section id="seccion-casas">
+            <h2>Mis Casas en Venta</h2>
+            <button id="btn-nueva-casa">+ Publicar Nueva Casa</button>
+            <div id="lista-casas">
+                <!-- Las casas se cargarán aquí dinámicamente -->
+            </div>
+        </section>
+
+        <!-- Sección para gestionar pedidos (si existe la tabla) -->
+        <section id="seccion-pedidos" style="display: none;">
+            <h2>Pedidos Recibidos</h2>
+            <div id="lista-pedidos"></div>
+        </section>
+    </main>
+
+    <!-- Modal para crear/editar una casa -->
+    <div id="modal-casa" style="display: none;">
+        <h3 id="modal-titulo">Nueva Casa</h3>
+        <form id="form-casa">
+            <input type="hidden" id="casa-id">
+            <label>Título: <input type="text" id="casa-titulo" required></label>
+            <label>Descripción: <textarea id="casa-descripcion"></textarea></label>
+            <label>Precio (USD): <input type="number" id="casa-precio" step="0.01"></label>
+            <label>Provincia: <input type="text" id="casa-provincia"></label>
+            <label>Habitaciones: <input type="number" id="casa-habitaciones"></label>
+            <label>Imagen (URL): <input type="text" id="casa-imagen"></label>
+            <button type="submit">Guardar</button>
+            <button type="button" id="btn-cancelar">Cancelar</button>
+        </form>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/supabase-config.js"></script>
+    <script src="js/panel-vendedor.js"></script>
+</body>
+</html>
